@@ -1,0 +1,25 @@
+../polus/.venv/bin/python check.py
+OK cuda: N=4, steps=2
+OK cuda_save: N=4, steps=2
+OK mpi: N=4, steps=2, p=1
+OK mpi: N=4, steps=2, p=2
+OK mpi: N=4, steps=2, p=4
+OK mpi: N=4, steps=2, p=8
+OK cuda: N=4, steps=300
+OK cuda_save: N=4, steps=300
+OK mpi: N=4, steps=300, p=1
+OK mpi: N=4, steps=300, p=2
+OK mpi: N=4, steps=300, p=4
+OK mpi: N=4, steps=300, p=8
+OK cuda: N=17, steps=20
+OK cuda_save: N=17, steps=20
+OK mpi: N=17, steps=20, p=1
+OK mpi: N=17, steps=20, p=2
+OK mpi: N=17, steps=20, p=4
+OK mpi: N=17, steps=20, p=8
+OK cuda: N=35, steps=10
+OK cuda_save: N=35, steps=10
+OK mpi: N=35, steps=10, p=1
+OK mpi: N=35, steps=10, p=2
+OK mpi: N=35, steps=10, p=4
+OK mpi: N=35, steps=10, p=8

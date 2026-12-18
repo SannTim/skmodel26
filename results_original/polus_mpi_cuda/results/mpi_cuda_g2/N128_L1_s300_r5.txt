@@ -1,0 +1,29 @@
+format=5 backend=mpi_cuda cluster=polus clock=CLOCK_MONOTONIC
+N=128 steps=300 processes=2 threads=1 gpus=2 overlap=1
+Lx=1 Ly=1 Lz=1 dt=0.0022552744890219759
+gpu_name=Tesla_P100-SXM2-16GB compute_capability=6.0
+gpu_bytes_per_rank=26492480 gpu_total_bytes=17071734784
+timer_scope=steps_with_launch_and_sync includes_transfers=1
+time_ns=61533389
+time_seconds=0.061533389
+final_max_error=0.0002876507336476708
+total_ns=781059080
+finalize_ns=318515552
+init_ns=337103456
+mpi_init_ns=170449574
+zero_ns=91296
+init_loop_ns=23456
+inner_ns=20669696
+boundary_ns=9696768
+pack_ns=0
+unpack_ns=0
+error_loop_ns=299740
+h2d_init_ns=40064
+d2h_steps_ns=6167648
+h2d_steps_ns=11149216
+d2h_final_ns=93280
+mpi_post_ns=1411747
+mpi_wait_ns=24307349
+mpi_collective_ns=33464876
+cleanup_ns=53740267
+host=polus-c4-ib.bmc.hpc.cs.msu.ru job=1656269 repeat=5

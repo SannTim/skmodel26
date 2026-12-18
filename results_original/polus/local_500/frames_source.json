@@ -1,0 +1,17 @@
+{
+  "host": "Tim",
+  "origin": "local",
+  "command": [
+    "/home/tim/uni/supercompi/polus/local_500/wave_omp_frames",
+    "128",
+    "500",
+    "1",
+    "1",
+    "1",
+    "--dump-errors",
+    "/home/tim/uni/supercompi/polus/local_500/frames.bin.gz"
+  ],
+  "source_sha256": "2b9ba49aa1d34136fcc5dfbb26db77eac249a2545512940c73087e12372cd3dd",
+  "fps": 10,
+  "slice": "z=Lz/2"
+}

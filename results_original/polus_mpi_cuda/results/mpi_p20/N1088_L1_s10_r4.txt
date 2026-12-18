@@ -1,0 +1,30 @@
+format=5 backend=mpi cluster=polus clock=CLOCK_MONOTONIC
+N=1088 steps=10 threads=1 processes=20
+px=5 py=2 pz=2
+workers=20
+Lx=1 Ly=1 Lz=1 dt=0.0002653264104731736
+clock_resolution_ns=1
+time_ns=13325464435
+time_seconds=13.325464435
+final_max_error=3.6203628983599856e-10
+timer_scope=steps_with_launch_and_sync includes_transfers=1
+total_ns=14947029225
+finalize_ns=443494662
+init_ns=871119543
+mpi_init_ns=242265570
+zero_ns=489150821
+init_loop_ns=136497303
+inner_ns=9879692135
+boundary_ns=3176788961
+pack_ns=192058668
+unpack_ns=127140555
+error_loop_ns=246907822
+h2d_init_ns=0
+d2h_steps_ns=0
+h2d_steps_ns=0
+d2h_final_ns=0
+mpi_post_ns=3699720
+mpi_wait_ns=3447744696
+mpi_collective_ns=961163649
+cleanup_ns=60965160
+host=polus-c4-ib.bmc.hpc.cs.msu.ru job=1656271 repeat=4

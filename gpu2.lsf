@@ -1,0 +1,16 @@
+#!/bin/bash
+#BSUB -J wave_gpu2
+#BSUB -q normal
+#BSUB -n 2
+#BSUB -W 00:20
+#BSUB -R "span[hosts=1]"
+#BSUB -gpu "num=2:mode=exclusive_process"
+#BSUB -o logs/gpu2.%J.out
+#BSUB -e logs/gpu2.%J.err
+
+set -e
+cd "$LS_SUBCWD"
+module load OpenMPI
+export PATH="/usr/local/cuda/bin:$PATH"
+bash run_polus_gpu.sh mpi_cuda_g2
+bash run_polus_gpu.sh mpi_cuda_g2_serial

@@ -1,0 +1,13 @@
+#!/bin/bash
+#BSUB -J wave_cpu864
+#BSUB -q normal
+#BSUB -n 20
+#BSUB -W 01:00
+#BSUB -R "span[hosts=1]"
+#BSUB -o logs/cpu864.%J.out
+#BSUB -e logs/cpu864.%J.err
+
+set -e
+cd "$LS_SUBCWD"
+module load OpenMPI
+bash run_polus_cpu.sh 864

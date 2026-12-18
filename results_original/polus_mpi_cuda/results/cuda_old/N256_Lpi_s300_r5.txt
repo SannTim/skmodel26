@@ -1,0 +1,11 @@
+format=4 backend=cuda cluster=polus clock=CLOCK_MONOTONIC
+N=256 steps=300 gpus=1 host_threads=1
+Lx=3.1415926535897931 Ly=3.1415926535897931 Lz=3.1415926535897931 dt=0.0035425768832699567
+block_x=32 block_y=4 block_z=2 threads_per_block=256
+gpu_name=Tesla_P100-SXM2-16GB compute_capability=6.0
+clock_resolution_ns=1
+timer_scope=steps_with_launch_and_sync includes_transfers=0
+time_ns=293603328
+time_seconds=0.293603328
+final_max_error=2.0938848858009784e-05
+host=polus-c3-ib.bmc.hpc.cs.msu.ru job=1656268 repeat=5

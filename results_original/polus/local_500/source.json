@@ -1,0 +1,19 @@
+{
+  "host": "Tim",
+  "origin": "local",
+  "command": [
+    "/home/tim/uni/supercompi/polus/bin/wave_omp",
+    "128",
+    "500",
+    "1",
+    "1",
+    "1",
+    "--dump-errors",
+    "/home/tim/uni/supercompi/polus/local_500/N128_L1_omp_p20_500.bin.gz"
+  ],
+  "OMP_NUM_THREADS": 20,
+  "OMP_DYNAMIC": "FALSE",
+  "OMP_WAIT_POLICY": "PASSIVE",
+  "CFLAGS": "-O2 -std=c11 -Wall -Wextra -Wpedantic -fopenmp",
+  "source_sha256": "500f8f4cbc7617f2f74d3c2ae35d6da4e0cd0961ddf283927411809220f02fb6"
+}

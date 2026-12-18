@@ -1,0 +1,38 @@
+Wed Dec  2 19:05:25 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5070 Ti     Off |   00000000:01:00.0 Off |                  N/A |
+|  0%   41C    P5             33W /  300W |   10206MiB /  16303MiB |      4%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            1996      G   /usr/bin/X                               26MiB |
+|    0   N/A  N/A            2044      C   ...ma.cpp/build/bin/llama-server       6798MiB |
+|    0   N/A  N/A            2593      G   Hyprland                                372MiB |
+|    0   N/A  N/A            2802      G   Xwayland                                  4MiB |
+|    0   N/A  N/A           31100      G   /usr/share/hiddify/hiddify              205MiB |
+|    0   N/A  N/A          295660      G   /usr/bin/sunshine                         5MiB |
+|    0   N/A  N/A          348669      G   kitty                                    34MiB |
+|    0   N/A  N/A         1954740      G   /usr/bin/Telegram                       443MiB |
+|    0   N/A  N/A         2074934      G   kitty                                    32MiB |
+|    0   N/A  N/A         2084443      G   kitty                                    42MiB |
+|    0   N/A  N/A         3011387      G   kitty                                    32MiB |
+|    0   N/A  N/A         3053229      G   kitty                                    22MiB |
+|    0   N/A  N/A         3646819      G   kitty                                    32MiB |
+|    0   N/A  N/A         3651823      G   kitty                                    32MiB |
+|    0   N/A  N/A         3659371      G   /usr/bin/kitty                           32MiB |
+|    0   N/A  N/A         3660755      G   kitty                                    44MiB |
+|    0   N/A  N/A         3693096    C+G   ...rack-uuid=3190708988185955192        575MiB |
+|    0   N/A  N/A         3711236      G   kitty                                    24MiB |
+|    0   N/A  N/A         3759958      G   kitty                                    16MiB |
++-----------------------------------------------------------------------------------------+

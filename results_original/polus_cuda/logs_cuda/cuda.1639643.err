@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "check.py", line 89, in <module>
+    check(n, steps, lengths)
+  File "check.py", line 61, in check
+    result = subprocess.run(
+AttributeError: 'module' object has no attribute 'run'

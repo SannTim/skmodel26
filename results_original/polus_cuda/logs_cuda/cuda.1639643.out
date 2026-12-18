@@ -1,0 +1,104 @@
+Sender: LSF System <lsfadmin@polus-c4-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1639643: <wave_cuda> in cluster <MSUCluster> Exited
+
+Job <wave_cuda> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-621-08> in cluster <MSUCluster> at Tue Dec  1 13:37:09 2026
+Job was executed on host(s) <polus-c4-ib.bmc.hpc.cs.msu.ru>, in queue <normal>, as user <edu-cmc-skmodel26-621-08> in cluster <MSUCluster> at Tue Dec  1 13:37:09 2026
+</home_edu/edu-cmc-skmodel26-621/edu-cmc-skmodel26-621-08> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-621/edu-cmc-skmodel26-621-08/polus_cuda> was used as the working directory.
+Started at Tue Dec  1 13:37:09 2026
+Terminated at Tue Dec  1 13:37:10 2026
+Results reported at Tue Dec  1 13:37:10 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/bash
+#BSUB -J wave_cuda
+#BSUB -q normal
+#BSUB -n 1
+#BSUB -W 01:00
+#BSUB -R "span[hosts=1]"
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -o logs_cuda/cuda.%J.out
+#BSUB -e logs_cuda/cuda.%J.err
+
+
+set -e
+cd "$LS_SUBCWD"
+export PATH="/usr/local/cuda/bin:$PATH"
+export LC_ALL=C
+export WAVE_CLUSTER=polus
+hostname
+nvcc --version
+nvidia-smi
+sha256sum wave_cuda.cu Makefile
+python3 check.py
+
+
+for n in 128 256 512; do
+    for length in 1 pi; do
+        ./bin/wave_cuda "$n" 20 "$length" "$length" "$length" > /dev/null
+
+
+        for repeat in 1 2 3 4 5; do
+            file="results_cuda/times/cuda/N${n}_L${length}_g1_r${repeat}.txt"
+            ./bin/wave_cuda "$n" 300 "$length" "$length" "$length" > "$file.part"
+            printf 'host=%s job=%s repeat=%s\n' "$(hostname)" "$LSB_JOBID" "$repeat" >> "$file.part"
+            mv "$file.part" "$file"
+        done
+    done
+done
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   0.22 sec.
+    Max Memory :                                 1 MB
+    Average Memory :                             1.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              1
+    Max Threads :                                1
+    Run time :                                   3 sec.
+    Turnaround time :                            1 sec.
+
+The output (if any) follows:
+
+polus-c4-ib.bmc.hpc.cs.msu.ru
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2019 NVIDIA Corporation
+Built on Thu_Oct_24_17:58:26_PDT_2019
+Cuda compilation tools, release 10.2, V10.2.89
+Tue Dec  1 13:37:09 2026       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 440.33.01    Driver Version: 440.33.01    CUDA Version: 10.2     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|===============================+======================+======================|
+|   0  Tesla P100-SXM2...  Off  | 00000002:01:00.0 Off |                  Off |
+| N/A   27C    P0    30W / 300W |     10MiB / 16280MiB |      0%   E. Process |
++-------------------------------+----------------------+----------------------+
+|   1  Tesla P100-SXM2...  Off  | 00000006:01:00.0 Off |                  Off |
+| N/A   25C    P0    30W / 300W |     10MiB / 16280MiB |      0%      Default |
++-------------------------------+----------------------+----------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                       GPU Memory |
+|  GPU       PID   Type   Process name                             Usage      |
+|=============================================================================|
+|  No running processes found                                                 |
++-----------------------------------------------------------------------------+
+b2115eb2b56dbba703f6a5ddb0613e2c015cdd96edc741de23c74b5a29baed1a  wave_cuda.cu
+55edec4a2761118c69c895202b353c4ed41452fcfbedc444d7c2046bf3d1a866  Makefile
+
+
+PS:
+
+Read file <logs_cuda/cuda.1639643.err> for stderr output of this job.
+

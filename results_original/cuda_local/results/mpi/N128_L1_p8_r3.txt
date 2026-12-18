@@ -1,0 +1,9 @@
+format=3 clock=CLOCK_MONOTONIC
+N=128 steps=300 threads=1 processes=8
+px=2 py=2 pz=2
+workers=8
+Lx=1 Ly=1 Lz=1 dt=0.0022552744890219759
+clock_resolution_ns=1
+time_ns=299052524
+time_seconds=0.299052524
+final_max_error=0.0002876507336476708

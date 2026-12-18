@@ -1,0 +1,10 @@
+{
+  "input_directory": "/home/tim/uni/supercompi/polus/local_500",
+  "N": 128,
+  "steps": 500,
+  "fps": 10,
+  "display_cells": 8,
+  "error": "Sampled from saved full 3D errors; uint16 quantization in the source dump.",
+  "solution": "Reconstructed from the saved numerical z=L/2 slice: u(x,y,z)=u(x,y,L/2)*sin(pi*z/L); valid for the single spatial mode of variant 5.",
+  "rendering": "matplotlib.axes3d.Axes3D.voxels with gaps and transparency."
+}

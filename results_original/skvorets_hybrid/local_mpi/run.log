@@ -1,0 +1,13 @@
+/home/tim/uni/supercompi/skvorets_hybrid/local_mpi/../../polus/.venv/bin/mpicc
+/home/tim/uni/supercompi/skvorets_hybrid/local_mpi/../../polus/.venv/bin/mpirun
+Traceback (most recent call last):
+  File "/home/tim/uni/supercompi/skvorets_hybrid/local_mpi/check.py", line 17, in <module>
+    check.check(n, lengths, processes, 1, variant, expected, error)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tim/uni/supercompi/skvorets_hybrid/check.py", line 57, in check
+    raise RuntimeError(result.stderr or result.stdout)
+RuntimeError: [mpiexec@Tim] HYDU_sock_listen (/mpich-5.0.2/src/pm/hydra/lib/utils/sock.c:60): cannot open socket (Operation not permitted)
+[mpiexec@Tim] HYDU_sock_create_and_listen_portstr (/mpich-5.0.2/src/pm/hydra/lib/utils/sock.c:483): unable to listen on port
+[mpiexec@Tim] HYD_pmci_launch_procs (/mpich-5.0.2/src/pm/hydra/mpiexec/pmiserv_pmci.c:98): unable to create PMI port
+[mpiexec@Tim] main (/mpich-5.0.2/src/pm/hydra/mpiexec/mpiexec.c:266): process manager returned error launching processes
+

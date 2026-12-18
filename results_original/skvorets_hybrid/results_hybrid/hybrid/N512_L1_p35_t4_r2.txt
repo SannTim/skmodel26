@@ -1,0 +1,10 @@
+format=3 clock=CLOCK_MONOTONIC
+N=512 steps=300 threads=4 processes=35
+px=7 py=5 pz=1
+workers=140
+Lx=1 Ly=1 Lz=1 dt=0.00056381862225549399
+clock_resolution_ns=1
+time_ns=5348876802
+time_seconds=5.348876802
+final_max_error=4.9209353328305561e-06
+host=pg[4-8] job=14141

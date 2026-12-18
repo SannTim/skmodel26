@@ -1,0 +1,9 @@
+/bin/
+/.build/
+/.venv/
+__pycache__/
+*.pyc
+*.part
+*.part.*
+*.bin.gz
+*.voxels.gz

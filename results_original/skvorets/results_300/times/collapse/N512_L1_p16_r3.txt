@@ -1,0 +1,8 @@
+format=2 clock=CLOCK_MONOTONIC dump_errors=0
+N=512 steps=300 threads=16 processes=1
+Lx=1 Ly=1 Lz=1 dt=0.00056381862225549399
+clock_resolution_ns=1
+time_ns=34003118552
+time_seconds=34.003118552
+final_max_error=4.9209353328305561e-06
+host=pg8 job=11437

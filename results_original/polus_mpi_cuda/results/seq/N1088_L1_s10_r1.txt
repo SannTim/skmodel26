@@ -1,0 +1,28 @@
+format=5 backend=seq cluster=polus clock=CLOCK_MONOTONIC
+N=1088 steps=10 threads=1 processes=1
+Lx=1 Ly=1 Lz=1 dt=0.0002653264104731736
+clock_resolution_ns=1
+time_ns=128361079197
+time_seconds=128.361079197
+final_max_error=3.6203628983599856e-10
+timer_scope=steps_with_launch_and_sync includes_transfers=0
+total_ns=142758796210
+finalize_ns=0
+init_ns=6573055887
+mpi_init_ns=0
+zero_ns=0
+init_loop_ns=6572805940
+inner_ns=128361077898
+boundary_ns=0
+pack_ns=0
+unpack_ns=0
+error_loop_ns=7545784946
+h2d_init_ns=0
+d2h_steps_ns=0
+h2d_steps_ns=0
+d2h_final_ns=0
+mpi_post_ns=0
+mpi_wait_ns=0
+mpi_collective_ns=0
+cleanup_ns=278875844
+host=polus-c4-ib.bmc.hpc.cs.msu.ru job=1656271 repeat=1

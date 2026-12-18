@@ -1,0 +1,7 @@
+format=2 clock=CLOCK_MONOTONIC dump_errors=0
+N=256 steps=300 threads=80 processes=1
+Lx=1 Ly=1 Lz=1 dt=0.001127637244510988
+clock_resolution_ns=1
+time_ns=2794323381
+time_seconds=2.794323381
+final_max_error=2.0938848858009784e-05

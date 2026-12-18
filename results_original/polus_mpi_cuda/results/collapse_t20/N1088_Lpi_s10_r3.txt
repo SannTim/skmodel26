@@ -1,0 +1,28 @@
+format=5 backend=omp_collapse cluster=polus clock=CLOCK_MONOTONIC
+N=1088 steps=10 threads=20 processes=1
+Lx=3.1415926535897931 Ly=3.1415926535897931 Lz=3.1415926535897931 dt=0.00083354750194587215
+clock_resolution_ns=1
+time_ns=14621292355
+time_seconds=14.621292355
+final_max_error=3.6203628983599856e-10
+timer_scope=steps_with_launch_and_sync includes_transfers=0
+total_ns=16367917871
+finalize_ns=0
+init_ns=851830588
+mpi_init_ns=0
+zero_ns=0
+init_loop_ns=851627392
+inner_ns=14621094870
+boundary_ns=0
+pack_ns=0
+unpack_ns=0
+error_loop_ns=298295974
+h2d_init_ns=0
+d2h_steps_ns=0
+h2d_steps_ns=0
+d2h_final_ns=0
+mpi_post_ns=0
+mpi_wait_ns=0
+mpi_collective_ns=0
+cleanup_ns=596488878
+host=polus-c4-ib.bmc.hpc.cs.msu.ru job=1656271 repeat=3

@@ -1,0 +1,9 @@
+format=2 clock=CLOCK_MONOTONIC dump_errors=0
+N=512 steps=300 threads=1 processes=20
+px=5 py=2 pz=2
+Lx=1 Ly=1 Lz=1 dt=0.00056381862225549399
+clock_resolution_ns=1
+time_ns=19320265122
+time_seconds=19.320265122
+final_max_error=4.9209353328305561e-06
+host=pg[4,6] job=13000

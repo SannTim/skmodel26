@@ -1,0 +1,10 @@
+OK mpi_cuda p=2 t=1 N=4 steps=1 overlap=True max_diff=0.000e+00
+OK mpi_cuda p=2 t=1 N=4 steps=1 overlap=False max_diff=0.000e+00
+OK mpi_cuda p=2 t=1 N=4 steps=2 overlap=True max_diff=0.000e+00
+OK mpi_cuda p=2 t=1 N=4 steps=2 overlap=False max_diff=0.000e+00
+OK mpi_cuda p=2 t=1 N=4 steps=300 overlap=True max_diff=2.026e-15
+OK mpi_cuda p=2 t=1 N=4 steps=300 overlap=False max_diff=2.026e-15
+OK mpi_cuda p=2 t=1 N=17 steps=20 overlap=True max_diff=5.551e-16
+OK mpi_cuda p=2 t=1 N=17 steps=20 overlap=False max_diff=5.551e-16
+OK mpi_cuda p=2 t=1 N=35 steps=20 overlap=True max_diff=3.435e-16
+OK mpi_cuda p=2 t=1 N=35 steps=20 overlap=False max_diff=3.435e-16
